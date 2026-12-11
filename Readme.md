@@ -79,6 +79,6 @@ The exact variables depend on the lesson. Refer to its source and notes for the 
 
 ## Notes
 
-- This repository is organized for learning, so each lesson is intentionally self-contained.
+- This repository is organized for learning, so each lesson is intentionally self-contained and justified.
 - `node_modules/`, build output, logs, environment files, and uploaded secrets are ignored by Git.
 - The examples are educational starting points and should be hardened with validation, rate limiting, secure production configuration, and error handling before deployment.

@@ -2,7 +2,7 @@
 
 A progressive Node.js backend learning repository. Each numbered directory builds on the previous lessons, starting with a raw HTTP server and gradually introducing Express, databases, file uploads, cloud storage, frontend integration, and authentication.
 
-## What is covered
+## In this repository
 
 | Lesson | Topics |
 | --- | --- |

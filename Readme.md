@@ -46,7 +46,7 @@ node server.js
 
 ## Environment variables
 
-Lessons that use external services expect environment variables in a local `.env` file. Never commit credentials or connection strings.
+Lessons that use external services expect environment variables in a local `.env` file. Never commit credentials or connection strings to prevent losing credentials.
 
 Common variables include:
 
